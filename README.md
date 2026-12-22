@@ -2,7 +2,7 @@
 
 ### Machine Learning Engineer | LLM Evaluation, RL Environments and AI Backends
 
-I build reinforcement learning environments, automated graders and AI backends. My recent work covers RLHF evaluation for frontier models, multimodal systems and open source search tools for PostgreSQL.
+I'm an ML Engineer with the skills behind frontier AI models: reinforcement learning, RLHF, reward design, LLM evaluation and GPU programming. I also build production AI backends and open source search tools for PostgreSQL.
 
 📍 Pakistan | 🎓 BS Artificial Intelligence, GIKI
 
